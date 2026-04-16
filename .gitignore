@@ -1,0 +1,15 @@
+/.expo
+/.idea
+/APKS
+/android
+/io
+/ignorefiles
+/node_modules
+/.vscode
+*.log
+*.lock
+*.tmp
+.env
+!.env.example.txt
+ServerFiles/data/
+/package-lock.json

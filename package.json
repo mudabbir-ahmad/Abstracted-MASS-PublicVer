@@ -1,0 +1,60 @@
+{
+  "name": "media-aggregation-and-sorting-system",
+  "version": "1.0.0",
+  "main": "App.js",
+  "scripts": {
+    "start": "NODE_ENV=development npx expo start",
+    "android": "NODE_ENV=development npx expo run:android",
+    "ios": "NODE_ENV=development npx expo run:ios",
+    "web": "NODE_ENV=development npx expo start --web",
+    "export": "NODE_ENV=production npx expo export",
+    "backend": "node ServerFiles/server.js"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.15.9",
+    "@react-navigation/native": "^7.2.2",
+    "@react-navigation/native-stack": "^7.14.11",
+    "axios": "^1.15.0",
+    "expo": "~55.0.15",
+    "expo-application": "~55.0.14",
+    "expo-auth-session": "~55.0.14",
+    "expo-blur": "~55.0.14",
+    "expo-crypto": "~55.0.14",
+    "expo-file-system": "~55.0.16",
+    "expo-linking": "~55.0.13",
+    "expo-media-library": "~55.0.14",
+    "expo-secure-store": "~55.0.13",
+    "expo-sqlite": "~55.0.15",
+    "expo-status-bar": "~55.0.5",
+    "expo-system-ui": "~55.0.15",
+    "expo-web-browser": "~55.0.14",
+    "fuse.js": "^7.1.0",
+    "react": "19.2.0",
+    "react-native": "0.83.4",
+    "react-native-gesture-handler": "~2.30.0",
+    "react-native-reanimated": "4.2.1",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-svg": "^15.15.4",
+    "react-native-svg-transformer": "^1.5.3",
+    "react-native-worklets": "0.7.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "babel-preset-expo": "~55.0.17",
+    "yarn": "^1.22.22"
+  },
+  "overrides": {
+    "jscodeshift": "0.16.1",
+    "chromium-edge-launcher": "0.3.0",
+    "@babel/plugin-proposal-class-properties": "npm:@babel/plugin-transform-class-properties@^7.25.9",
+    "@babel/plugin-proposal-nullish-coalescing-operator": "npm:@babel/plugin-transform-nullish-coalescing-operator@^7.25.9",
+    "@babel/plugin-proposal-optional-chaining": "npm:@babel/plugin-transform-optional-chaining@^7.25.9",
+    "glob": "^13.0.6",
+    "rimraf": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "private": true
+}
