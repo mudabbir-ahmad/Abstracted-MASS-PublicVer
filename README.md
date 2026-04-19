@@ -50,12 +50,23 @@ Node requirement: `>=20.19.4`.
 
 Useful scripts:
 ```bash
-npm run start
-npm run android
-npm run ios
-npm run web
+npx expo run:android
+npm expo run:ios
 ```
 
+### To Build APK/IPA:
+
+IOS IPA Build
+
+```bash
+eas build --profile preview --local --output ./APKS/mass.ipa -p ios
+```
+
+Android APK Build 
+
+```bash
+eas build --profile preview --local --output ./APKS/mass.apk -p android
+```
 These scripts set `NODE_ENV` automatically so Expo can load the correct mode during bundling.
 
 
